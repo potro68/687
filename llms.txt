@@ -40,6 +40,7 @@ Site: https://go687.com/ · About: https://go687.com/about/ · Contact: see the 
 - [How to Validate a Train Ticket in Italy (and Avoid Fines)](https://go687.com/guides/validate-train-ticket-italy.html): Which Italian train tickets need validation, how to stamp a paper ticket, check-in for digital regional tickets, and what to do if you forgot.
 - [Venice in 2 days: itinerary, where to sleep and how to get there](https://go687.com/guides/venice-2-days.html): Venice in 2 days: a day-by-day itinerary (St Mark's, Rialto, Murano, Burano, Dorsoduro), where to sleep.
 - [Venice access fee: who pays, dates, price and how to book](https://go687.com/guides/venice-access-fee.html): Venice access fee explained: €5 or €10, which days and hours, who is exempt (hotel guests, under 14), how to get the QR code and how to pay less.
+- [Driving in Italy: all the rules on one page](https://go687.com/italy/driving.html): Hub page for driving in Italy — ZTL, speed limits and Tutor, motorway tolls, parking lines, fuel, car rental documents, and how fines reach rental cars, linking to each full guide.
 - [ZTL in Italy: How to Avoid Fines When Driving](https://go687.com/guides/ztl-italy.html): What a ZTL is in Italy, how to read the gates, how fines reach rental cars months later, and how to drive to your hotel without a ticket.
 
 ## Japan guides
