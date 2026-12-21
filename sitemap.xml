@@ -3,15 +3,15 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://go687.com/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <image:image><image:loc>https://go687.com/assets/hero-travel-bg.webp</image:loc></image:image>
     <image:image><image:loc>https://go687.com/assets/687-italy-showcase.webp</image:loc></image:image>
     <image:image><image:loc>https://go687.com/assets/687-japan-showcase.webp</image:loc></image:image>
   </url>
   <url><loc>https://go687.com/products/italy.html</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://go687.com/products/japan.html</loc><lastmod>2026-11-02</lastmod></url>
-  <url><loc>https://go687.com/guides/</loc><lastmod>2026-11-10</lastmod></url>
-  <url><loc>https://go687.com/guides/english-menu-japan.html</loc><lastmod>2026-11-08</lastmod></url>
+  <url><loc>https://go687.com/guides/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://go687.com/guides/english-menu-japan.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://go687.com/guides/japanese-restaurant-phrases.html</loc><lastmod>2026-11-08</lastmod></url>
   <url><loc>https://go687.com/guides/earthquake-japan-tourists.html</loc><lastmod>2026-10-25</lastmod></url>
   <url><loc>https://go687.com/guides/shinkansen-guide.html</loc><lastmod>2026-10-25</lastmod></url>
@@ -25,8 +25,8 @@
   <url><loc>https://go687.com/terms.html</loc></url>
   <url><loc>https://go687.com/687-italy-user-guide.pdf</loc><lastmod>2026-10-16</lastmod></url>
   <url><loc>https://go687.com/687-japan-user-guide.pdf</loc><lastmod>2026-10-16</lastmod></url>
-  <url><loc>https://go687.com/it/guides/</loc><lastmod>2026-11-10</lastmod></url>
-  <url><loc>https://go687.com/it/guides/english-menu-japan.html</loc><lastmod>2026-11-08</lastmod></url>
+  <url><loc>https://go687.com/it/guides/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://go687.com/it/guides/english-menu-japan.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://go687.com/it/guides/japanese-restaurant-phrases.html</loc><lastmod>2026-11-08</lastmod></url>
   <url><loc>https://go687.com/it/guides/earthquake-japan-tourists.html</loc><lastmod>2026-11-08</lastmod></url>
   <url><loc>https://go687.com/it/guides/shinkansen-guide.html</loc><lastmod>2026-11-08</lastmod></url>
@@ -34,7 +34,7 @@
   <url><loc>https://go687.com/it/guides/italy-train-strikes.html</loc><lastmod>2026-11-08</lastmod></url>
   <url><loc>https://go687.com/it/guides/trenitalia-vs-italo.html</loc><lastmod>2026-11-08</lastmod></url>
   <url><loc>https://go687.com/it/guides/validate-train-ticket-italy.html</loc><lastmod>2026-11-08</lastmod></url>
-  <url><loc>https://go687.com/it/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://go687.com/it/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://go687.com/it/products/italy.html</loc><lastmod>2026-11-08</lastmod></url>
   <url><loc>https://go687.com/it/products/japan.html</loc><lastmod>2026-11-08</lastmod></url>
   <url><loc>https://go687.com/guides/fiumicino-airport-to-rome.html</loc><lastmod>2026-11-09</lastmod></url>
@@ -44,9 +44,9 @@
   <url><loc>https://go687.com/about/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://go687.com/it/about/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://go687.com/italy/</loc><lastmod>2026-11-10</lastmod></url>
-  <url><loc>https://go687.com/japan/</loc><lastmod>2026-11-10</lastmod></url>
+  <url><loc>https://go687.com/japan/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://go687.com/it/italy/</loc><lastmod>2026-11-10</lastmod></url>
-  <url><loc>https://go687.com/it/japan/</loc><lastmod>2026-11-10</lastmod></url>
+  <url><loc>https://go687.com/it/japan/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://go687.com/guides/jr-pass-worth-it.html</loc><lastmod>2026-11-10</lastmod></url>
   <url><loc>https://go687.com/it/guides/jr-pass-worth-it.html</loc><lastmod>2026-11-10</lastmod></url>
   <url><loc>https://go687.com/guides/narita-haneda-to-tokyo.html</loc><lastmod>2026-11-10</lastmod></url>
@@ -81,8 +81,8 @@
    <url><loc>https://go687.com/it/guides/tokyo-3-days.html</loc><lastmod>2026-11-15</lastmod></url>
    <url><loc>https://go687.com/guides/kyoto-to-osaka.html</loc><lastmod>2026-11-16</lastmod></url>
    <url><loc>https://go687.com/it/guides/kyoto-to-osaka.html</loc><lastmod>2026-11-16</lastmod></url>
-   <url><loc>https://go687.com/guides/rome-to-florence-train.html</loc><lastmod>2026-11-16</lastmod></url>
-   <url><loc>https://go687.com/it/guides/rome-to-florence-train.html</loc><lastmod>2026-11-16</lastmod></url>
+   <url><loc>https://go687.com/guides/rome-to-florence-train.html</loc><lastmod>2026-11-29</lastmod></url>
+   <url><loc>https://go687.com/it/guides/rome-to-florence-train.html</loc><lastmod>2026-11-29</lastmod></url>
    <url><loc>https://go687.com/guides/florence-to-venice-train.html</loc><lastmod>2026-11-17</lastmod></url>
    <url><loc>https://go687.com/it/guides/florence-to-venice-train.html</loc><lastmod>2026-11-17</lastmod></url>
    <url><loc>https://go687.com/guides/tokyo-to-hakone.html</loc><lastmod>2026-11-17</lastmod></url>
@@ -105,8 +105,8 @@
    <url><loc>https://go687.com/it/guides/tokyo-where-to-stay.html</loc><lastmod>2026-11-20</lastmod></url>
    <url><loc>https://go687.com/guides/puglia-7-days.html</loc><lastmod>2026-11-21</lastmod></url>
    <url><loc>https://go687.com/it/guides/puglia-7-days.html</loc><lastmod>2026-11-21</lastmod></url>
-   <url><loc>https://go687.com/guides/japan-trip-cost.html</loc><lastmod>2026-11-21</lastmod></url>
-   <url><loc>https://go687.com/it/guides/japan-trip-cost.html</loc><lastmod>2026-11-21</lastmod></url>
+   <url><loc>https://go687.com/guides/japan-trip-cost.html</loc><lastmod>2026-12-15</lastmod></url>
+   <url><loc>https://go687.com/it/guides/japan-trip-cost.html</loc><lastmod>2026-12-15</lastmod></url>
    <url><loc>https://go687.com/guides/italy-tipping-etiquette.html</loc><lastmod>2026-11-22</lastmod></url>
    <url><loc>https://go687.com/it/guides/italy-tipping-etiquette.html</loc><lastmod>2026-11-22</lastmod></url>
    <url><loc>https://go687.com/guides/new-year-japan-2027.html</loc><lastmod>2026-11-22</lastmod></url>
